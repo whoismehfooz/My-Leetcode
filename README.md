@@ -29,23 +29,49 @@ My-Leetcode/
 ├── ✅ solved-problems/     # Complete archive of solved solutions
 ├── 📄 LICENSE
 └── 📖 README.md
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/whoismehfooz/My-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/whoismehfooz/My-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/whoismehfooz/My-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-| [0278-first-bad-version](https://github.com/whoismehfooz/My-Leetcode/tree/main/0278-first-bad-version/) | Easy |
-## Interactive
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0278-first-bad-version](https://github.com/whoismehfooz/My-Leetcode/tree/main/0278-first-bad-version/) | Easy |
-<!---LeetCode Topics End-->
+```
+---
+```text
+Folder                            What Goes Here                                  Best Used For
+📅 daily-problems/         Problem of the Day & daily                         warmupsTracking streak & consistency
+🔥 hot-list/               Hard patterns, edge-case heavy & FAANG staples     Pre-interview rapid revision
+✅ solved-problems/        All accepted solutions organized cleanly           Long-term reference & review
+```
+📊 Progress Tracker
+---
+```text
+Difficulty          Solved          Status
+🟢 Easy               0          🚧 In Progress
+🟡 Medium             0          🚧 In Progress
+🔴 Hard               0          ⏳ Queued
+Total                 0          🚀 Rolling
+```
+Update counts manually as you push solutions.
+
+🛠️ Solution Naming & Commit Convention
+---
+File naming:
+```
+Plaintext<problem-number>-<problem-name>.py
+# Example: 0001-two-sum.py
+```
+---
+```
+Commit format:
+Prefix             When to Use                      Example
+feat:          New solved problem             feat: add 0001-two-sum
+hot:           Added to hot-list              hot: add 0146-lru-cache
+daily:         Daily POTD submission          daily: solve 2027-01-01 potd
+chore:         Repo/folder/README updates     chore: update README stats
+```
+⚡ Quick Revision Checklist
+---
+```
+[ ] Write brute-force logic first
+[ ] Optimize Time & Space complexity
+[ ] Add short comment for core intuition + Big-O
+[ ] If it took >25 mins or needed hints → drop it in hot-list/ 
+```
+🔥Maintained by @whoismehfooz 
+-
+🚀Consistency > Intensity.
