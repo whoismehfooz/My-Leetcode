@@ -43,4 +43,9 @@ My-Leetcode/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/whoismehfooz/My-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0278-first-bad-version](https://github.com/whoismehfooz/My-Leetcode/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/whoismehfooz/My-Leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
