@@ -75,15 +75,3 @@ chore:         Repo/folder/README updates     chore: update README stats
 🔥Maintained by @whoismehfooz 
 -
 🚀Consistency > Intensity.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/whoismehfooz/My-Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/whoismehfooz/My-Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
-<!---LeetCode Topics End-->
