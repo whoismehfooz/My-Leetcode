@@ -75,3 +75,15 @@ chore:         Repo/folder/README updates     chore: update README stats
 🔥Maintained by @whoismehfooz 
 -
 🚀Consistency > Intensity.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/whoismehfooz/My-Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/whoismehfooz/My-Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+<!---LeetCode Topics End-->
